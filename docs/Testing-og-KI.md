@@ -14,8 +14,7 @@ Testingen var vellykket. De testede funksjonene fungerte som forventet, og syste
 <img width="1201" height="53" alt="Screenshot 2026-12-01 213546" src="https://github.com/user-attachments/assets/4712b15d-bb11-4685-be9c-6a184916af92" />
 Figur 1. Resultat fra lærerens systemtest: 51 tester bestått, ingen feilet eller hoppet over. Byggingen (build) lyktes.
 
-I tillegg gjennomførte gruppemedlemmene egne tester av applikasjonen. Testene fungerte som forventet.
-
+**Gruppemedlemmene gjennomførte også manuelle tester direkte i BeredLink. De prøvde å registrere nye brukere. Logge inn og opprette, redigere og slette ressurser gjennom applikasjonens brukergrensesnitt. Etter hver handling kontrollerte de at funksjonen fungerte som forventet. Testene ble gjennomført uten at det oppstod feil som hindret funksjonaliteten.**
 
 **2. Brukervennlighetstesting**
 
