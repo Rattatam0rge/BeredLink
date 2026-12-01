@@ -30,7 +30,7 @@ Kunstig intelligens har blitt benyttet som en støttespiller gjennom utviklingen
 
 KI-verktøyene har hovedsakelig blitt brukt til å forstå eksisterende kode, feilsøke og få støtte til implementering av funksjonalitet. De har også blitt brukt til å diskutere mulige løsninger på tekniske utfordringer.
 
-Eksempler på promptkommandoer som har blitt brukt, er:
+Eksempler på promptkommandoer som har blitt brukt:
 
 - "Kan du forklare hva denne delen av koden gjør?"
 - "Kan du hjelpe oss med å finne årsaken til denne feilmeldingen?"
