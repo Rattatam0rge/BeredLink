@@ -86,3 +86,10 @@ Database og opplastede filer lagres i Docker-volumer, slik at data kan bevares m
 | `Migrations/` | EF Core-migrasjoner for databaseskjemaet |
 | `wwwroot/` | Statiske filer: CSS, JavaScript og bilder |
 | `FeedbackMap.Tests/` | Enhetstester med xUnit |
+
+
+## Testing og kvalitetssikring
+
+Testing og kvalitetssikring av BeredLink omfatter systemtesting, brukervennlighetstesting og sikkerhetstesting. Gruppen har også dokumentert bruken av kunstig intelligens i utviklingsprosessen.
+
+Se [Testing og KI](docs/Testing-og-KI.md) for fullstendig dokumentasjon.
