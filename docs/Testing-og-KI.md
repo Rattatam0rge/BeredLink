@@ -32,10 +32,10 @@ KI-verktøyene har hovedsakelig blitt brukt til å forstå eksisterende kode, fe
 
 Eksempler på promptkommandoer som har blitt brukt, er:
 
-- «Kan du forklare hva denne delen av koden gjør?»
-- «Kan du hjelpe oss med å finne årsaken til denne feilmeldingen?»
-- «Hvordan kan vi implementere denne funksjonen i ASP.NET Core MVC?»
-- «Kan du foreslå en løsning på dette problemet og forklare hvordan den fungerer?»
+- "Kan du forklare hva denne delen av koden gjør?"
+- "Kan du hjelpe oss med å finne årsaken til denne feilmeldingen?"
+- "Hvordan kan vi implementere denne funksjonen i ASP.NET Core MVC?"
+- "Kan du foreslå en løsning på dette problemet og forklare hvordan den fungerer?"
 
 Deler av koden har blitt skrevet ved hjelp av KI. Forslagene har blitt brukt som støtte i utviklingsarbeidet, og gruppen har hatt ansvar for å vurdere, forstå og tilpasse løsningene til prosjektets behov.
 
