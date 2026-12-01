@@ -48,5 +48,5 @@ Eksempler på promptkommandoer som har blitt brukt:
 - "Hvordan kan vi implementere denne funksjonen i ASP.NET Core MVC?"
 - "Kan du foreslå en løsning på dette problemet og forklare hvordan den fungerer?"
 
-KI-verktøyene ble brukt som assistanse i kodingen. De ga støtte til å forstå og arbeide med kode.Feilsøke og finne løsninger på tekniske utfordringer. Gruppen vurderte forslagene og tilpasset dem til prosjektets behov.
+KI-verktøyene ble brukt som assistanse i kodingen. De ga støtte til å forstå og arbeide med kode,feilsøke og finne løsninger på tekniske utfordringer. Gruppen vurderte forslagene og tilpasset dem til prosjektets behov.
 KI har dermed fungert som et supplement til gruppens egen kompetanse og arbeidsinnsats.
