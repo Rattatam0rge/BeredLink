@@ -11,8 +11,13 @@ Følgende funksjoner ble testet:
 •	Sletting av ressurser.
 Testingen var vellykket. De testede funksjonene fungerte som forventet, og systemet oppfylte kravene til funksjonalitet som ble undersøkt.
 
+&nbsp;
+
 <img width="1201" height="53" alt="Screenshot 2026-12-01 213546" src="https://github.com/user-attachments/assets/4712b15d-bb11-4685-be9c-6a184916af92" />
 Figur 1. Resultat fra lærerens systemtest: 51 tester bestått, ingen feilet eller hoppet over. Byggingen (build) lyktes.
+
+
+&nbsp;
 
 Gruppemedlemmene gjennomførte også manuelle tester direkte i BeredLink. De prøvde å registrere nye brukere. Logge inn og opprette, redigere og slette ressurser gjennom applikasjonens brukergrensesnitt. 
 Etter hver handling kontrollerte de at funksjonen fungerte som forventet. Testene ble gjennomført uten at det oppstod feil som hindret funksjonaliteten.
