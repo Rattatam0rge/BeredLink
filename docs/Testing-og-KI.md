@@ -1,6 +1,6 @@
 Testing og kvalitetssikring av BeredLink
 
-1. Systemtesting
+## 1. Systemtesting
    
 Systemtesting ble gjennomført for å undersøke om BeredLink fungerer som forventet. Testingen omfattet registrering av nye brukere, innlogging og administrasjon av ressurser.
 Følgende funksjoner ble testet:
@@ -11,20 +11,24 @@ Følgende funksjoner ble testet:
 •	Sletting av ressurser.
 Testingen var vellykket. De testede funksjonene fungerte som forventet, og systemet oppfylte kravene til funksjonalitet som ble undersøkt.
 
-2. Brukervennlighetstesting
+<img width="1201" height="53" alt="Screenshot 2026-12-01 213546" src="https://github.com/user-attachments/assets/4712b15d-bb11-4685-be9c-6a184916af92" />
+Figur 1. Resultat fra lærerens systemtest: 51 tester bestått, ingen feilet eller hoppet over. Byggingen (build) lyktes.
+
+
+## 2. Brukervennlighetstesting
 
 
 Brukervennlighetstesting ble gjennomført for å undersøke hvor enkelt det er for brukerne å benytte BeredLink. Testingen omfattet bruk av applikasjonens funksjoner og navigasjon mellom de ulike delene av systemet.
 Under Expo-presentasjonen mottok gruppen positive tilbakemeldinger på løsningen. Det ble samtidig gitt tilbakemelding om at fargenyansen på kartet kunne vært annerledes for å forbedre brukeropplevelsen.
 Gruppen vurderer å gjøre endringer i kartets fargebruk, men dette er foreløpig ikke avklart. Tilbakemeldingen er derfor registrert som et mulig forbedringsområde for videreutvikling av løsningen.
 
-3. Sikkerhetstesting
+## 3. Sikkerhetstesting
 
 Sikkerhetstesting har vært en del av kvalitetssikringen av BeredLink. Gruppen har gjennomført en innledende sikkerhetskontroll og vurderer sikkerhetstestingen som tilstrekkelig for systemets nåværende utviklingsfase.
 Ved innlevering vurderer gruppen at de sikkerhetsaspektene som er relevante for den eksisterende funksjonaliteten, er tilstrekkelig testet.
 Dersom det blir aktuelt å videreutvikle prosjektet i fremtiden, kan ytterligere sikkerhetstesting være nødvendig. Dette kan blant annet omfatte videre testing av kontoverifisering, tofaktorautentisering og andre sikkerhetstiltak som eventuelt implementeres.
 
-4. Bruk av kunstig intelligens
+## 4. Bruk av kunstig intelligens
 
 Kunstig intelligens har blitt benyttet som en støttespiller gjennom utviklingen av BeredLink. Gruppen har brukt ChatGPT, Claude og GitHub Copilot i Visual Studio som hjelpemidler i utviklingsarbeidet.
 
